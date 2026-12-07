@@ -65,7 +65,7 @@ export function HeroBackgroundCarousel({
           sizes="100vw"
           className="animate-in fade-in object-cover opacity-40 duration-1000 motion-reduce:animate-none"
         />
-        <div className="from-navy via-navy/85 to-navy/40 absolute inset-0 bg-gradient-to-r" />
+        <div className="from-navy via-navy/75 to-navy/10 absolute inset-0 bg-gradient-to-r" />
       </div>
 
       <div

@@ -19,7 +19,7 @@ export function SiteLogo() {
         loading="eager"
         className="h-12 w-12 shrink-0 rounded-md object-contain"
       />
-      <span className="font-heading text-navy text-sm leading-tight font-semibold sm:text-base">
+      <span className="font-heading text-navy text-sm leading-tight font-extrabold sm:text-base">
         {brandName}
       </span>
     </Link>

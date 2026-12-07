@@ -95,7 +95,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-navy from-navy via-navy to-navy-dark relative overflow-hidden bg-gradient-to-br text-white">
+      <section className="bg-navy from-navy via-navy to-navy-dark relative overflow-hidden  text-white bg-gradient-to-r">
         <HeroBackgroundCarousel slides={heroBackgroundSlides} />
         <Container className="relative z-10 grid gap-10 py-16 sm:py-20 lg:py-2 xl:grid-cols-[2fr_3fr] xl:items-center">
           <div className="relative z-10">
