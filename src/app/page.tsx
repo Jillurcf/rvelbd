@@ -97,7 +97,7 @@ export default function Home() {
       {/* Hero */}
       <section className="bg-navy from-navy via-navy to-navy-dark relative overflow-hidden bg-gradient-to-br text-white">
         <HeroBackgroundCarousel slides={heroBackgroundSlides} />
-        <Container className="relative z-10 grid gap-10 py-16 sm:py-20 lg:py-24 xl:grid-cols-[2fr_3fr] xl:items-center">
+        <Container className="relative z-10 grid gap-10 py-16 sm:py-20 lg:py-2 xl:grid-cols-[2fr_3fr] xl:items-center">
           <div className="relative z-10">
             <p className="text-brand mb-3 inline-block rounded-full bg-white/10 px-4 py-1 text-xs font-medium tracking-wide uppercase">
               Engineering • Supply • Installation
@@ -140,7 +140,7 @@ export default function Home() {
               ))}
             </ul>
           </div>
-          <div className="relative mx-auto aspect-square w-full max-w-[560px]">
+          <div className="relative mx-auto aspect-square w-full max-w-5/6">
             <DomeGallery
               images={galleryImages}
               fit={0.85}

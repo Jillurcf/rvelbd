@@ -13,11 +13,11 @@ export function SiteLogo() {
       <Image
         src="/images/logo/rvel_logo.webp"
         alt={`${brandName} logo`}
-        width={58}
-        height={58}
+        width={48}
+        height={48}
         sizes="64px"
         loading="eager"
-        className="h-16 w-16 shrink-0 rounded-md object-contain"
+        className="h-12 w-12 shrink-0 rounded-md object-contain"
       />
       <span className="font-heading text-navy text-sm leading-tight font-semibold sm:text-base">
         {brandName}
