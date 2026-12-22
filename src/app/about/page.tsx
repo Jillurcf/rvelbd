@@ -49,7 +49,7 @@ const companyFacts = [
   {
     label: "Core Areas",
     value:
-      "LPG and gas systems, power supply, solar, fire safety, and water purification support",
+      "LPG and gas systems, power supply, solar, fire safety, and land scaping support",
   },
   {
     label: "Service Approach",

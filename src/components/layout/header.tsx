@@ -178,7 +178,7 @@ function DesktopNav() {
   );
 }
 
-function MobileServices() {
+function MobileServices({ onNavigate }: { onNavigate: () => void }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(pathname.startsWith("/services"));
   const [openChild, setOpenChild] = useState<string | null>(
@@ -190,6 +190,7 @@ function MobileServices() {
       <div className="flex items-center">
         <Link
           href="/services"
+          onClick={onNavigate}
           className={cn(
             "flex-1 rounded-md px-3 py-2.5 text-sm font-medium",
             pathname.startsWith("/services")
@@ -222,6 +223,7 @@ function MobileServices() {
                 <div className="flex items-center">
                   <Link
                     href={service.href}
+                    onClick={onNavigate}
                     aria-current={
                       pathname === service.href ? "page" : undefined
                     }
@@ -263,6 +265,7 @@ function MobileServices() {
                       <Link
                         key={child.slug}
                         href={child.href}
+                        onClick={onNavigate}
                         aria-current={
                           pathname === child.href ? "page" : undefined
                         }
@@ -289,10 +292,11 @@ function MobileServices() {
 
 function MobileNav() {
   const pathname = usePathname();
+  const [open, setOpen] = useState(false);
 
   return (
     <div className="lg:hidden">
-      <Sheet>
+      <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger asChild>
           <Button variant="ghost" size="icon-lg" aria-label="Open menu">
             <Menu />
@@ -305,7 +309,12 @@ function MobileNav() {
           <div className="flex flex-col overflow-y-auto px-4 pb-8">
             {mainNavLinks.map((link) => {
               if (link.href === "/services") {
-                return <MobileServices key={link.href} />;
+                return (
+                  <MobileServices
+                    key={link.href}
+                    onNavigate={() => setOpen(false)}
+                  />
+                );
               }
               const isActive =
                 link.href === "/"
@@ -315,6 +324,7 @@ function MobileNav() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  onClick={() => setOpen(false)}
                   className={cn(
                     "block rounded-md px-3 py-2.5 text-sm font-medium",
                     isActive ? "text-brand-strong" : "text-gray-700",
@@ -327,7 +337,9 @@ function MobileNav() {
             })}
             <div className="mt-6">
               <Button asChild className="w-full">
-                <Link href="/contact">Request a Quote</Link>
+                <Link href="/contact" onClick={() => setOpen(false)}>
+                  Request a Quote
+                </Link>
               </Button>
             </div>
             <div className="mt-6 space-y-2 text-sm text-gray-600">

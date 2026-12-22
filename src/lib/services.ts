@@ -9,8 +9,8 @@ import {
   Gauge,
   Hammer,
   Layers,
-  ShieldCheck,
   Sun,
+  Trees,
   Zap,
   type LucideIcon,
 } from "lucide-react";
@@ -49,7 +49,7 @@ export const serviceGroups: {
     id: "gas",
     title: "LPG & Gas Solutions",
     intro:
-      "Industrial supply and system solutions for LPG and SNGC applications, delivered with attention to safety and operational requirements.",
+      "Industrial supply and system solutions for LPG and SNG applications, delivered with attention to safety and operational requirements.",
   },
   {
     id: "infrastructure",
@@ -123,17 +123,17 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: "sngc-supply-manufacturing",
-    title: serviceTitles.sngcSupplyManufacturing,
+    slug: "sng-supply-manufacturing",
+    title: serviceTitles.sngSupplyManufacturing,
     short:
-      "Supply and manufacturing support for SNGC-related requirements for industrial and infrastructure projects.",
+      "Supply and manufacturing support for SNG-related requirements for industrial and infrastructure projects.",
     description:
-      "Raj Volt Energy Limited provides SNGC supply and manufacturing support for clients requiring dependable sourcing and coordinated project delivery. Services are structured to support technical specifications, project timelines, and site needs.",
+      "Raj Volt Energy Limited provides SNG supply and manufacturing support for clients requiring dependable sourcing and coordinated project delivery. Services are structured to support technical specifications, project timelines, and site needs.",
     icon: Factory,
     group: "gas",
     image: {
-      src: "/images/Services/sngc-supply-manufacturing.webp",
-      alt: "Industrial manufacturing and SNGC supply operations",
+      src: "/images/Services/sng-supply-manufacturing.webp",
+      alt: "Industrial manufacturing and SNG supply operations",
     },
     included: [
       "Sourcing and supply coordination",
@@ -142,7 +142,7 @@ export const services: Service[] = [
       "Technical coordination with client and project teams",
     ],
     whyChoose: [
-      "Support for project-specific SNGC requirements.",
+      "Support for project-specific SNG requirements.",
       "Coordinated supply and manufacturing workflows.",
       "Professional service for industrial clients.",
     ],
@@ -375,28 +375,28 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: "rvel-water-purifier",
-    title: serviceTitles.waterPurifier,
+    slug: "rvel-land-scaping",
+    title: serviceTitles.landScaping,
     short:
-      "Water purification system supply and installation support for commercial and industrial applications.",
+      "Landscaping planning, supply, and installation support for commercial and industrial properties.",
     description:
-      "We support clients with water purification solutions, including equipment supply coordination, installation support, and commissioning assistance aligned to application requirements.",
-    icon: ShieldCheck,
+      "We support clients with landscaping solutions, including site planning coordination, material supply, installation support, and handover assistance aligned to project requirements.",
+    icon: Trees,
     group: "safety",
     image: {
-      src: "/images/Services/rvel-water-purifier.webp",
-      alt: "Industrial water purification and filtration system",
+      src: "/images/Services/rvel-land-scaping.webp",
+      alt: "Landscaping and outdoor green space development",
     },
     included: [
-      "Water purifier system supply coordination",
-      "Installation and integration support",
-      "Commissioning support as included in scope",
-      "Ongoing service coordination as agreed",
+      "Landscaping planning and site coordination",
+      "Supply of landscaping materials and plants",
+      "Installation and ground preparation support",
+      "Handover and ongoing maintenance coordination as agreed",
     ],
     whyChoose: [
-      "Solutions tailored to application needs.",
-      "Support from supply through installation.",
-      "Service focused on reliable operation.",
+      "Solutions tailored to site and application needs.",
+      "Coordinated supply and installation services.",
+      "Service focused on reliable, lasting results.",
     ],
   },
 ];

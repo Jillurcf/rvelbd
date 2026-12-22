@@ -1,13 +1,13 @@
 export const serviceTitles = {
   lpgReticulation: "LPG Reticulation",
   lpgSupply: "LPG Supply",
-  sngcSupplyManufacturing: "SNGC Supply & Manufacturing",
+  sngSupplyManufacturing: "SNG Supply & Manufacturing",
   installation: "Installation",
   polycarbonate: "RVEL Polycarbonate",
   powerSupply: "RVEL Power Supply",
   solarSystem: "RVEL Solar System",
   fireSafety: "RVEL Fire Safety",
-  waterPurifier: "RVEL Water Purifier",
+  landScaping: "RVEL Land Scaping",
 } as const;
 
 export const serviceOptions: readonly string[] = Object.values(serviceTitles);

@@ -10,7 +10,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Which services does Raj Volt Energy Limited provide?",
     answer:
-      "Our services include LPG reticulation and supply, SNGC supply and manufacturing, installation, polycarbonate, power supply, solar systems, fire safety, and water purification.",
+      "Our services include LPG reticulation and supply, SNG supply and manufacturing, installation, polycarbonate, power supply, solar systems, fire safety, and land scaping.",
   },
   {
     question: "What comes under RVEL Power Supply?",
@@ -23,7 +23,7 @@ const faqItems: FaqItem[] = [
       "Support can include system planning, component supply, installation coordination, and testing or commissioning assistance as defined by the project scope.",
   },
   {
-    question: "Can I enquire about solar, fire safety, or water purification?",
+    question: "Can I enquire about solar, fire safety, or land scaping?",
     answer:
       "Yes. These are listed services. Select the service on the contact form and share the requirements for your project.",
   },

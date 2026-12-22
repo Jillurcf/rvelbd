@@ -23,7 +23,7 @@ export function Footer() {
           <p className="text-sm leading-relaxed">
             {siteConfig.name} delivers engineering, industrial supply,
             installation, and infrastructure solutions across LPG and gas
-            systems, power and energy, solar, fire safety, water purification,
+            systems, power and energy, solar, fire safety, land scaping,
             and industrial applications.
           </p>
           {socialLinks.length > 0 ? (

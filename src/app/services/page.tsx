@@ -11,7 +11,7 @@ import { childServiceHref, serviceBySlug, serviceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "Our Services | Raj Volt Energy Limited",
   description:
-    "Explore services from Raj Volt Energy Limited: LPG reticulation and supply, SNGC supply and manufacturing, installation, RVEL power supply, solar, fire safety, and water purifier solutions.",
+    "Explore services from Raj Volt Energy Limited: LPG reticulation and supply, SNG supply and manufacturing, installation, RVEL power supply, solar, fire safety, and RVEL land scaping solutions.",
   path: "/services",
 });
 

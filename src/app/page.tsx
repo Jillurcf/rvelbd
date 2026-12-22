@@ -19,7 +19,7 @@ export const metadata = createMetadata({
   title:
     "Engineering, Industrial Supply & Installation Solutions | Raj Volt Energy Limited",
   description:
-    "Raj Volt Energy Limited provides engineering expertise, industrial supply solutions, installation and technical services across LPG and gas systems, power and energy, solar, fire safety, water purification, and industrial infrastructure.",
+    "Raj Volt Energy Limited provides engineering expertise, industrial supply solutions, installation and technical services across LPG and gas systems, power and energy, solar, fire safety, landscaping, and industrial infrastructure.",
 });
 
 const galleryImages = [
@@ -32,8 +32,8 @@ const galleryImages = [
     alt: "LPG storage tanks and gas supply infrastructure",
   },
   {
-    src: "/images/Services/sngc-supply-manufacturing.webp",
-    alt: "Industrial manufacturing and SNGC supply operations",
+    src: "/images/Services/sng-supply-manufacturing.webp",
+    alt: "Industrial manufacturing and SNG supply operations",
   },
   {
     src: "/images/Services/installation.webp",
@@ -72,8 +72,8 @@ const galleryImages = [
     alt: "Industrial fire sprinkler piping and fire protection system",
   },
   {
-    src: "/images/Services/rvel-water-purifier.webp",
-    alt: "Industrial water purification and filtration system",
+    src: "/images/Services/rvel-land-scaping.webp",
+    alt: "Landscaping and outdoor green space development",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function Home() {
             <p className="mt-5 max-w-lg text-sm leading-relaxed text-gray-300 sm:text-base">
               Raj Volt Energy Limited delivers integrated engineering,
               industrial supply, and installation support for LPG and gas
-              systems, power and energy, solar, fire safety, water purification,
+              systems, power and energy, solar, fire safety, landscaping,
               and industrial infrastructure projects.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">

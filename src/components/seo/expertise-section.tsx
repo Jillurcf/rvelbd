@@ -3,11 +3,11 @@ import Link from "next/link";
 import {
   ArrowRight,
   BatteryCharging,
-  Droplets,
   Factory,
   Flame,
   Gauge,
   Sun,
+  Trees,
 } from "lucide-react";
 
 import { Container } from "@/components/layout/container";
@@ -29,7 +29,7 @@ const capabilities = [
     icon: Gauge,
     image: getCapabilityImage("lpg-reticulation"),
     title: "LPG & Gas Systems",
-    text: "Reticulation planning, LPG supply, and SNGC supply and manufacturing support for industrial and commercial facilities.",
+    text: "Reticulation planning, LPG supply, and SNG supply and manufacturing support for industrial and commercial facilities.",
   },
   {
     icon: BatteryCharging,
@@ -50,10 +50,10 @@ const capabilities = [
     text: "Fire safety system supply and installation support focused on safe, coordinated project delivery.",
   },
   {
-    icon: Droplets,
-    image: getCapabilityImage("rvel-water-purifier"),
-    title: "Water Purification",
-    text: "Water purification system supply, installation coordination, and commissioning support for facilities.",
+    icon: Trees,
+    image: getCapabilityImage("rvel-land-scaping"),
+    title: "Land Scaping",
+    text: "Landscaping planning, material supply, and installation coordination for commercial and industrial properties.",
   },
   {
     icon: Factory,

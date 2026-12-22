@@ -3,6 +3,7 @@ import {
   Breadcrumbs,
   type BreadcrumbItem,
 } from "@/components/layout/breadcrumbs";
+import { ReadMoreText } from "@/components/ui/read-more-text";
 
 export function PageHeader({
   title,
@@ -17,7 +18,7 @@ export function PageHeader({
 }) {
   return (
     <section className="bg-navy text-white">
-      <Container className="py-14 sm:py-16">
+      <Container className="py-8 sm:py-16">
         {breadcrumbs ? (
           <Breadcrumbs items={breadcrumbs} className="mb-3" />
         ) : breadcrumb ? (
@@ -29,7 +30,10 @@ export function PageHeader({
           {title}
         </h1>
         {description ? (
-          <p className="mt-4 max-w-2xl text-gray-300">{description}</p>
+          <ReadMoreText
+            text={description}
+            className="mt-2 max-w-2xl text-gray-300 sm:mt-4"
+          />
         ) : null}
       </Container>
     </section>

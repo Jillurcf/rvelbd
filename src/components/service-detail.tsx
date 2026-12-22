@@ -80,8 +80,8 @@ export function ServiceDetail({
         breadcrumbs={breadcrumbs}
       />
 
-      <Container className="py-16">
-        <div className="relative mb-12 aspect-[2/1] w-full overflow-hidden rounded-xl shadow-sm">
+      <Container className="pt-0 pb-16 sm:py-16">
+        <div className="relative left-1/2 mb-12 aspect-[2/1] w-screen max-w-none -translate-x-1/2 overflow-hidden rounded-none shadow-sm sm:static sm:left-auto sm:w-full sm:translate-x-0 sm:rounded-xl">
           <Image
             src={hero.src}
             alt={hero.alt}
